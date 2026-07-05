@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffde7;
+    color: #333;
+}
+
+header {
+    background-color: #f9a825;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: white;
+}
+
+header p {
+    font-size: 1.1em;
+    color: #fff8e1;
+    margin-top: 8px;
+}
+
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h2 {
+    font-size: 1.6em;
+    color: #f57f17;
+    margin-bottom: 16px;
+    border-bottom: 2px solid #f9a825;
+    padding-bottom: 8px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    padding: 8px 0;
+    border-bottom: 1px solid #ffe082;
+}
+
+ul li::before {
+    content: "🍌 ";
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    border: 2px solid #ffe082;
+    border-radius: 10px;
+    padding: 20px;
+    flex: 1;
+    min-width: 200px;
+}
+
+.card h3 {
+    color: #f57f17;
+    margin-bottom: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #f9a825;
+    color: white;
+    margin-top: 40px;
+}
